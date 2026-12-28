@@ -1,0 +1,15 @@
+name: Source release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - run: bash scripts/package.sh
+      - run: cat dist/SHA256SUMS

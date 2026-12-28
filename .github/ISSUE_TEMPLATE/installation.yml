@@ -1,0 +1,37 @@
+name: Installation help
+description: Diagnose a build or loader issue
+title: '[Installation help] '
+body:
+- type: markdown
+  attributes:
+    value: Remove usernames, file paths and secrets. Do not attach ASIs, saves or
+      full logs.
+- type: textarea
+  id: details
+  attributes:
+    label: Details
+    description: Which setup step failed? What was the exact sanitized error?
+  validations:
+    required: true
+- type: textarea
+  id: environment
+  attributes:
+    label: Environment
+    description: OS, game build, port and launcher version, VISE, ViceHook, Kerosene,
+      community and upstream versions.
+  validations:
+    required: true
+- type: textarea
+  id: mods
+  attributes:
+    label: Other mods and settings
+    description: List relevant plugins, non-default options and isolation steps.
+  validations:
+    required: false
+- type: textarea
+  id: evidence
+  attributes:
+    label: Evidence
+    description: Optional sanitized log excerpts, screenshots or short video.
+  validations:
+    required: false
